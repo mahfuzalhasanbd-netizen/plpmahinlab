@@ -3,14 +3,14 @@
     "id": "8b83ed80d999311f",
     "username": "mahfuz24",
     "password": "2407",
-    "expiresAt": "2025-12-31",
+    "expiresAt": "2026-12-31",
     "allowOffline": true
   },
   {
     "id": "android_device_id_2",
     "username": "mahfuz24",
     "password": "2407",
-    "expiresAt": "2025-11-30",
+    "expiresAt": "2026-11-30",
     "allowOffline": false
   }
 ]
@@ -19,6 +19,6 @@
     "id": "8b83ed80d999311f",
     "username": " mahfuz24",
     "password": "2407",
-    "expiresAt": "2025-12-31",
+    "expiresAt": "2026-12-31",
     "allowOffline": true
   },
